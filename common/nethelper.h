@@ -38,6 +38,7 @@
 #include <netdb.h>
 #include <sys/types.h>
 #include <sys/socket.h>
+#include <netinet/in.h>
 
 typedef int sock_t;
 #define net_init()   ((void)0)
